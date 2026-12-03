@@ -26,7 +26,7 @@ Lets talk about what I don’t mean a bit. There are factors and structures, as 
 
 ### Leadership Error — Make it So #1
 
-![](/essays/images/leaning-tower-mistakes-cost-companies-billions/03-0-SQZPSv06LHbDbOht.jpg)
+![Captain Picard seated in his command chair with the caption Make It So](/essays/images/leaning-tower-mistakes-cost-companies-billions/03-0-SQZPSv06LHbDbOht.jpg)
 
 Unless you’re conning a starship enterprise with push-button efficiency, expecting a system with thousands of components and people to change on a dime can create enough turbulence to fling off the crown jewels.
 
@@ -48,7 +48,7 @@ The thing is, we’re hard-wired for exploration and it takes a LOT more effort 
 
 Dispersion happens when people overfocus on exploratory tactics and defocus on the harvesting phase of business. When you invest more than 2/3 of your resources to capitalizing on what you know, you are taking advantage of compounding effects. If you’re a leader, you might even organize your engineering efforts around these ratios using [dual-track development](https://jpattonassociates.com/dual-track-development/). *Keep in mind, effective change across teams takes the coordination of principals, staff engineers, leads, and architects.*
 
-![](/essays/images/leaning-tower-mistakes-cost-companies-billions/04-0-BvwG44feAnwPmwQy.png)
+![Hand-drawn diagram of ideas flowing through discovery and MVP tests into delivery toward product-market fit and vision](/essays/images/leaning-tower-mistakes-cost-companies-billions/04-0-BvwG44feAnwPmwQy.png)
 
 ### Turbulence — What happens when you really crank the wheel of a complex system?
 
@@ -166,7 +166,7 @@ Social debt can cause collapse as well.
 
 Alice never saw that Walrus and Carpenter eat so many sweet little oysters.
 
-![](/essays/images/leaning-tower-mistakes-cost-companies-billions/08-0-NR-elErHiu1ptKvI.jpg)
+![A vintage cartoon of the Walrus and the Carpenter on the beach with a crowd of oysters](/essays/images/leaning-tower-mistakes-cost-companies-billions/08-0-NR-elErHiu1ptKvI.jpg)
 
 ## Engineering Standards and Ethical Business Impact
 

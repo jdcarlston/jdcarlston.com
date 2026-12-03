@@ -44,14 +44,14 @@ Who are you optimizing for, if you’re not optimizing for your customers? The a
 
 I want our system to constrain that impulse as much as possible, so I am hoping to help people understand how to organize our teams for [humanocratic](https://www.humanocracy.com/) structure based on the [principles of lean product development flow](https://www.pdma.org/page/review_principles_pr), when it happens.
 
-![](/essays/images/my-learning-journey-through-the-clothing-industry-part-3/02-1-QL56bJ405JXnIhhGKx_pMQ.jpeg)
+![The book Costume, Textiles and Jewellery of India lying on a table](/essays/images/my-learning-journey-through-the-clothing-industry-part-3/02-1-QL56bJ405JXnIhhGKx_pMQ.jpeg)
 
 I’m also seeing how lean principles are so foundational to any system of change and production. People use different words for them but the underlying system of production, the math, [Ashby’s law of requisite variety](https://pespmc1.vub.ac.be/REQVAR.html), [Conway’s](https://en.wikipedia.org/wiki/Conway%27s_law) etc still applies. As you’d expect.
 
 ![Source: https://www.independent.co.uk/climate-change/news/fast-fashion-ghana-clothes-waste-b2132399.html](/essays/images/my-learning-journey-through-the-clothing-industry-part-3/03-1-RKiRrgR5pI3eFoJBxaB3vA.jpg)
 *Source: [https://www.independent.co.uk/climate-change/news/fast-fashion-ghana-clothes-waste-b2132399.html](https://www.independent.co.uk/climate-change/news/fast-fashion-ghana-clothes-waste-b2132399.html)*
 
-![](/essays/images/my-learning-journey-through-the-clothing-industry-part-3/04-1-EYx6tu3_wEGOOy7_ZSPy5w.jpg)
+![Aerial view of a beach covered in heaps of discarded clothing where waves wash in](/essays/images/my-learning-journey-through-the-clothing-industry-part-3/04-1-EYx6tu3_wEGOOy7_ZSPy5w.jpg)
 
 Fashion has a ton of waste at various levels, and is creating massive amounts of waste on the planet, from the water we drink and the [mountains of clothes](https://www.independent.co.uk/climate-change/news/fast-fashion-ghana-clothes-waste-b2132399.html) we offshore to “dispose.”
 

@@ -5,7 +5,7 @@ date: 2021-01-05
 topic: "architecture"
 medium_url: https://medium.com/@rozmadder/when-quality-is-important-6cda3e3099e
 ---
-![](/essays/images/when-quality-is-important/01-1-8jNuOBYOx-cq-K69qcVyxA.png)
+![A diagram of quality attribute scenarios, showing source, stimulus, artifact, environment, response and response measure](/essays/images/when-quality-is-important/01-1-8jNuOBYOx-cq-K69qcVyxA.png)
 
 * * *
 

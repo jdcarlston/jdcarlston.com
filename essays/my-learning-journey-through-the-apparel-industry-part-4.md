@@ -9,7 +9,7 @@ medium_url: https://medium.com/@rozmadder/my-learning-journey-through-the-appare
 ---
 Today was the last day at Sue’s house. Sue has been a gracious host and was kind enough to demonstrate her amazing cooking during our visit. She even gifted some books to us today.
 
-![](/essays/images/my-learning-journey-through-the-apparel-industry-part-4/01-1-DhXPHJskgLyIqUgKdzkeFw.jpeg)
+![An older woman with long blond hair seated at a restaurant table with a bottle of sparkling water](/essays/images/my-learning-journey-through-the-apparel-industry-part-4/01-1-DhXPHJskgLyIqUgKdzkeFw.jpeg)
 
 This morning I worked to identify gaps in my knowledge of the processes, found a few key documents and kept working on a first draft of an offer sheet for investors and a strategic Wardley Map of the high-level industry components we’re working with.
 
@@ -37,7 +37,7 @@ On the way we discussed a bit of what we want to create with our local Love Labs
 
 Chick also managed to get a bunch of work done somehow as well. His co-workers call him the wizard for good reason.
 
-![](/essays/images/my-learning-journey-through-the-apparel-industry-part-4/06-1-ySwAzV2LpLmgJRw0KQ5nXA.jpeg)
+![Looking up into an intricate white geometric dome](/essays/images/my-learning-journey-through-the-apparel-industry-part-4/06-1-ySwAzV2LpLmgJRw0KQ5nXA.jpeg)
 
 I’m glad I got to explore the grounds before it got dark and am excited to more tomorrow.
 

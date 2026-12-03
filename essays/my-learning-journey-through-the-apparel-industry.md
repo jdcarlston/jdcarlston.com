@@ -35,7 +35,7 @@ I learned that clothing has (or should have) PRs and commit logs, only they have
 
 Today I also learned I’m a standard missy curvy size 8 even though I’m often wearing anywhere from a 2 to a 12 in standard US sizes and a 28/38 in EU, which is a bit more strict on standards.
 
-![](/essays/images/my-learning-journey-through-the-apparel-industry/03-1-ObUzUCgn-lRo8EDDuZtSNw.jpeg)
+![A woman seen from behind in a fitted cream jumpsuit, standing in a doorway with rolls of paper beside her](/essays/images/my-learning-journey-through-the-apparel-industry/03-1-ObUzUCgn-lRo8EDDuZtSNw.jpeg)
 
 But clothing sizes are soo inaccurate these days, and they are not getting better. And DCS exists to address this (and more).
 

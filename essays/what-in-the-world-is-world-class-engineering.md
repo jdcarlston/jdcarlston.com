@@ -189,7 +189,7 @@ I will use my [Quality Attribute Scenario Canvas](https://docs.google.com/presen
 
 I have started building a [Wardley Map](https://docs.google.com/presentation/d/1zturYs_IeqHXeEwFAxTkqpLq8BTU_YRlpkmhnlA-Fz0/edit#slide=id.g7956e7d49c_0_112) to help me understand and visualize the linguistic and evolution space in the broader marketplace of ideas. We’ll see if anything comes of it.
 
-![](/essays/images/what-in-the-world-is-world-class-engineering/03-1-DIBWM2hLF0gFWaxrVPtDUA.png)
+![A Wardley map titled The Golden Goose of World-Class Engineering Organizations, plotting qualities like creativity, trust and growth by value chain visibility and evolution](/essays/images/what-in-the-world-is-world-class-engineering/03-1-DIBWM2hLF0gFWaxrVPtDUA.png)
 
 From there I can begin working out potential system tests based on the scenarios I’ve outlined. Those system tests will help us determine an MVP for successful measurements of “World-Class Engineering” as we go along.
 

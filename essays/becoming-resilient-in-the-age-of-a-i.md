@@ -124,7 +124,7 @@ If teams aren’t working on improving things that the customers find frustratin
 
 ## Domain Driven Design Theory & Practices
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/11-1-0SYBBulAKQBsiBBSV3GKBQ.png)
+![Book covers on domain-driven design](/essays/images/becoming-resilient-in-the-age-of-a-i/11-1-0SYBBulAKQBsiBBSV3GKBQ.png)
 
 1. [Domain-Driven Design](https://www.domainlanguage.com/ddd/)
 2. [Domain-Driven Design Quickly](https://www.infoq.com/minibooks/domain-driven-design-quickly/) (free from InfoQ)
@@ -140,7 +140,7 @@ The other books on DDD such as “[Domain-Driven Design Quickly](https://www.inf
 
 ## Flow Efficiency
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/12-1-Sojn8Hbw0bkLDGbATsacwA.png)
+![Book covers on product development flow, lean thinking and lean process](/essays/images/becoming-resilient-in-the-age-of-a-i/12-1-Sojn8Hbw0bkLDGbATsacwA.png)
 
 1. [Principles of Product Development Flow](http://lpd2.com/)
 2. [This is Lean](https://thisislean.com/)
@@ -154,7 +154,7 @@ The books “[Principles of Product Development Flow](http://lpd2.com/),” “[
 
 ## DevOps & Continuous Improvement
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/13-1-ZJ7dcr4Y3X8c6V2dSVNOyQ.png)
+![Book covers including The Phoenix Project, Continuous Delivery, The DevOps Handbook and Accelerate](/essays/images/becoming-resilient-in-the-age-of-a-i/13-1-ZJ7dcr4Y3X8c6V2dSVNOyQ.png)
 
 1. [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/)
 2. [Continuous Delivery](https://martinfowler.com/books/continuousDelivery.html)
@@ -167,7 +167,7 @@ They cover the basics of DevOps, from its foundational concepts to the basic imp
 
 ## Collaboration & Clean Coding
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/14-1-FZrAyCVuSOlfQLS1kN2hPw.png)
+![Book covers on software teaming, mob programming, making work visible and agile technical practices](/essays/images/becoming-resilient-in-the-age-of-a-i/14-1-FZrAyCVuSOlfQLS1kN2hPw.png)
 
 1. [Software Teaming](https://softwareteaming.com/)
 2. [Code with the Wisdom of the Crowd](https://pragprog.com/titles/mpmob/code-with-the-wisdom-of-the-crowd/)
@@ -176,7 +176,7 @@ They cover the basics of DevOps, from its foundational concepts to the basic imp
 
 “[Software Teaming](https://softwareteaming.com/)” lays the foundation for collaborative coding by exploring the dynamics of effective ways for teams to work together. The authors changed how people code into a more dynamic and effective process with these practices. “[Code with the Wisdom of the Crowd](https://pragprog.com/titles/mpmob/code-with-the-wisdom-of-the-crowd/)” builds upon this foundation by[highlighting the benefits of collaborative coding practices.](https://www.productthinking.cc/p/making-work-visible-exposing-time) “[Making Work Visible](https://itrevolution.com/product/making-work-visible/)” complements these books by providing techniques to visualize, build dashboards, and manage work effectively, enhancing collaboration and transparency. “[Agile Technical Practices Distilled](https://leanpub.com/agiletechnicalpracticesdistilled)” is a great practical book that focuses on helping teams work together to implement skills that support agility, testing, and collaboration, ensuring the delivery of high-quality software.
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/15-1-w6UYgkDrCow04UplEMxk4g.png)
+![Book covers for Team Topologies and Dynamic Reteaming](/essays/images/becoming-resilient-in-the-age-of-a-i/15-1-w6UYgkDrCow04UplEMxk4g.png)
 
 1. [Team Topologies](https://teamtopologies.com/)
 2. [Dynamic Reteaming](https://www.heidihelfand.com/dynamic-reteaming/)
@@ -185,7 +185,7 @@ These two books are interconnected in their exploration of team organization, ad
 
 All these books offer insights into creating and evolving teams in the context of software development. They acknowledge [Conway’s Law](https://en.wikipedia.org/wiki/Conway%27s_law), provide guidance on how to structure teams effectively, optimize communication and collaboration, and embrace change and adaptability. By studying and applying the knowledge and practices presented in these books, organizations can create resilient and high-performing teams that are able to adapt to changing circumstances and deliver successful software outcomes.
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/16-1-2iau_2ss7W5WnVhXMoMbsA.png)
+![Book covers on test-driven development, secure design, clean code and refactoring](/essays/images/becoming-resilient-in-the-age-of-a-i/16-1-2iau_2ss7W5WnVhXMoMbsA.png)
 
 1. [Test Driven Development](https://martinfowler.com/bliki/TestDrivenDevelopment.html)
 2. [Secure By Design](https://www.manning.com/books/secure-by-design)
@@ -196,7 +196,7 @@ These books emphasize good software development practices and code quality. “[
 
 ## Designing Amazing User Experiences
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/17-1-l1Mvw342HZGxMOJdGRKsZg.png)
+![Book covers for Talking to Humans, Observing the User Experience and The Discipline of Organizing](/essays/images/becoming-resilient-in-the-age-of-a-i/17-1-l1Mvw342HZGxMOJdGRKsZg.png)
 
 1. [Talking to Humans](https://www.talkingtohumans.com/)
 2. [Observing the User Experience](https://www.sciencedirect.com/book/9780123848697/observing-the-user-experience)
@@ -212,7 +212,7 @@ Together, these books provide a comprehensive approach to designing user experie
 
 ## Social & Organizational Motivation
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/18-1-iM4kLCAG5om0q13cVjW3NA.png)
+![Book covers for Crucial Conversations, The Fifth Discipline, Drive and Humanocracy](/essays/images/becoming-resilient-in-the-age-of-a-i/18-1-iM4kLCAG5om0q13cVjW3NA.png)
 
 1. [Crucial Conversations](https://cruciallearning.com/crucial-conversations-book/)
 2. [The Fifth Discipline](https://thesystemsthinker.com/the-fifth-discipline-fieldbook-a-guide-to-the-learning-organization/)
@@ -225,7 +225,7 @@ Together, these books provide a comprehensive approach to designing user experie
 
 ## Systems Theory & Complexity
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/19-1-MAAdUm2Eilrjg7mEvh1zyw.png)
+![Book covers on systems thinking, diversity and complexity, including The Systems Bible](/essays/images/becoming-resilient-in-the-age-of-a-i/19-1-MAAdUm2Eilrjg7mEvh1zyw.png)
 
 1. [The Systems Bible](https://verraes.net/2013/08/john-gall-systemantics-the-systems-bible/)
 2. [The Diversity Bonus](https://sites.lsa.umich.edu/scottepage/home/the-diversity-bonus/)
@@ -236,7 +236,7 @@ Together, these books provide a comprehensive approach to designing user experie
 
 ## Microservices — Distributed Application Dynamics
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/20-1-00lt37Il72sYMy8C7ih2uA.png)
+![Book covers on micro-frontends and microservices](/essays/images/becoming-resilient-in-the-age-of-a-i/20-1-00lt37Il72sYMy8C7ih2uA.png)
 
 1. [Building Micro-Frontends](https://www.buildingmicrofrontends.com/)
 2. [Micro Frontends In Action](https://www.manning.com/books/micro-frontends-in-action?new=true)
@@ -250,7 +250,7 @@ I feel pretty strongly at this point that microservices should be very carefully
 
 ## Distributed Data Systems — Understanding Data
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/21-1-Q7ms_9vMNsX89bHJmZGVcw.png)
+![Book covers on data mesh, data-intensive applications, data and reality, and algorithms](/essays/images/becoming-resilient-in-the-age-of-a-i/21-1-Q7ms_9vMNsX89bHJmZGVcw.png)
 
 1. [Data Mesh](https://www.datamesh-architecture.com/)
 2. [Designing Data-Intensive Applications](https://dataintensive.net/)
@@ -261,7 +261,7 @@ Modernizing data architecture, engineering, and algorithms is essential. (BTW I�
 
 ## Event-Driven Systems — Engineering for Flow
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/22-1-v3mJcENPM1FNJjUbRe-Puw.png)
+![Book covers on CQRS, event sourcing and flow architectures](/essays/images/becoming-resilient-in-the-age-of-a-i/22-1-v3mJcENPM1FNJjUbRe-Puw.png)
 
 1. [Command Query Responsibility Segregation by Example](https://leanpub.com/cqrs-by-example/)
 2. [CQRS (Command Query Responsibility Segregation)](https://www.amazon.com/CQRS-Command-Query-Responsibility-Segregation/dp/1795874775)
@@ -274,7 +274,7 @@ By studying and applying the knowledge from these books, software architects and
 
 ## Technology Architecture & Architectural Patterns
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/23-1-KJ7Hgu5L5JwDwped8UVudQ.png)
+![Book covers on software design patterns, enterprise integration, evolutionary architecture and software architecture](/essays/images/becoming-resilient-in-the-age-of-a-i/23-1-KJ7Hgu5L5JwDwped8UVudQ.png)
 
 1. [Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns)
 2. [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/)
@@ -289,7 +289,7 @@ Using the set of knowledge, techniques, and best practices in these books can he
 
 ## Strategy
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/24-1-edXu3S4pcvE0sCoEkXoftQ.png)
+![Book covers for Wardley Maps, Good Strategy Bad Strategy and The Art of Strategy](/essays/images/becoming-resilient-in-the-age-of-a-i/24-1-edXu3S4pcvE0sCoEkXoftQ.png)
 
 1. [Learn Wardley Mapping](https://learnwardleymapping.com/book/)
 2. [Good Strategy Bad Strategy](https://www.penguinrandomhouse.ca/books/208668/good-strategy-bad-strategy-by-richard-rumelt/9780307886231)
@@ -324,4 +324,4 @@ Perhaps one day AI systems will build all our killer apps, but we’re still qui
 
 More likely we will use AI systems to innovate with more resilience and connectedness. In the meantime businesses need engineers and architects to learn, test, design, build, assess, and refactor code fit for meaningful purpose.
 
-![](/essays/images/becoming-resilient-in-the-age-of-a-i/26-0-7gtDO3E-phTGlQ44.png)
+![A strip of an ornate antique map border](/essays/images/becoming-resilient-in-the-age-of-a-i/26-0-7gtDO3E-phTGlQ44.png)

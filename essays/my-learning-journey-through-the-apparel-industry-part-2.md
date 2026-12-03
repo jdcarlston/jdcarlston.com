@@ -9,7 +9,7 @@ medium_url: https://medium.com/@rozmadder/my-learning-journey-through-the-clothi
 ---
 Last night was filled with interesting dreams at Sue’s home. I do a lot of fast, symbolic processing of context that way.
 
-![](/essays/images/my-learning-journey-through-the-apparel-industry-part-2/01-1-tmacIyolIFsQTFNMXBPg2w.jpeg)
+![An unmade bed piled with floral pillows and bedding](/essays/images/my-learning-journey-through-the-apparel-industry-part-2/01-1-tmacIyolIFsQTFNMXBPg2w.jpeg)
 
 I woke up and journaled. I’m reverse engineering a few systems right now.
 
@@ -82,6 +82,6 @@ I’d rather be walking around being ridiculous. Maybe you’ll run into us in t
 
 Tell me what makes you light up today?
 
-![](/essays/images/my-learning-journey-through-the-apparel-industry-part-2/09-1-bpefUKSDH7UX2RvyglSkNQ.jpeg)
+![A selfie of two people in playful costumes, one in pink bunny ears and pink glasses, one in a green dinosaur hood and bow tie](/essays/images/my-learning-journey-through-the-apparel-industry-part-2/09-1-bpefUKSDH7UX2RvyglSkNQ.jpeg)
 
 ad astra 93 93/93

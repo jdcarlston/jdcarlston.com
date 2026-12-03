@@ -5,7 +5,7 @@ date: 2020-12-31
 topic: "communication"
 medium_url: https://medium.com/@rozmadder/may-i-have-a-few-words-with-you-2e52874a0a44
 ---
-![](/essays/images/may-i-have-a-few-words-with-you/01-1-jXSU2gnSF5XzObp0sv4eSw.png)
+![A word cloud led by communicate, ask, take, try, better and more](/essays/images/may-i-have-a-few-words-with-you/01-1-jXSU2gnSF5XzObp0sv4eSw.png)
 
 * * *
 

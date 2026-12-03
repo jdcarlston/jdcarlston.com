@@ -65,7 +65,7 @@ Knowing what you want to create and why is key — especially when you accou
 - Use the blueprints to identify gaps and holes and to align the business operations.
 - Work with teams to start identifying tasks and subtasks to implement technological solutions to changing processes.
 
-![](/essays/images/blueprints-for-success-tackling-the-post-merger-integration-blues/02-0-sVbF7vdRYXqd0h34.jpg)
+![A detailed value chain map spread on a wooden table, with linked boxes and market needs around the edges](/essays/images/blueprints-for-success-tackling-the-post-merger-integration-blues/02-0-sVbF7vdRYXqd0h34.jpg)
 
 Depending on the merger there could be a LOT of people involved. Collaboration sessions, Roaming Mobs, Maps and blueprints are some of the most helpful tools we found when performing a large integration.
 
@@ -85,7 +85,7 @@ Depending on the merger there could be a LOT of people involved. Collaboration s
 - Different people might break off and diverge to do separate lines of discovery, but will regroup (converge) at a predetermined time.
 - Do this as often as necessary to complete the work. Limit your company WIP to two of these system issues at time.
 
-![](/essays/images/blueprints-for-success-tackling-the-post-merger-integration-blues/03-0-Fk6cyHNu_UwwkOaZ.jpg)
+![An illustrated open-plan office where many people code together at shared screens, labeled Roaming Mob Programming Mob](/essays/images/blueprints-for-success-tackling-the-post-merger-integration-blues/03-0-Fk6cyHNu_UwwkOaZ.jpg)
 
 * * *
 
