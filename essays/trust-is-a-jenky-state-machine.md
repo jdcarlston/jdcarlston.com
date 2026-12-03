@@ -123,6 +123,8 @@ Conspiracy theories always hold some element of a lack of trust in an institutio
 
 If you’re interested in having a conversation about trust let me know what you think. My thoughts are still pretty nascent.
 
+Since writing this I’ve gathered more on trust in the Red Thread Labs Library: [Brené Brown on trust and courage](https://www.red-thread-labs.com/library/brene-brown/), [Crucial Conversations](https://www.red-thread-labs.com/library/crucial-conversations/) and [John Gottman’s research on couples](https://www.red-thread-labs.com/library/john-gottman/).
+
 * * *
 
 ![Trustworthy is being accountable, not perfect. Courtesy https://www.meaningfullife.com/what-is-trust/](/essays/images/trust-is-a-jenky-state-machine/03-0-KydZptj1YdUkKWuG.jpg)

@@ -1,0 +1,8 @@
+name: indexnow
+inputs:
+  - name: key
+    description: Your IndexNow key (letters and numbers). It isn't secret; it's published as /<key>.txt so search engines can confirm the site is yours.
+    required: true
+  - name: host
+    description: The site's host, e.g. www.red-thread-labs.com
+    required: true

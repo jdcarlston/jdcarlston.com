@@ -7,3 +7,4 @@ writing/
 _to_delete/
 .wtmp/
 netlify/functions/consulting.generated.json
+.indexnow-last-sitemap.json
