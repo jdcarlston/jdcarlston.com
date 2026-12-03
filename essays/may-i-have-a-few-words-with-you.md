@@ -1,6 +1,7 @@
 ---
 title: "May I have a few words with you…"
 subtitle: "And Six Words That you Just Might Want to Avoid"
+description: "Six words that get in the way of saying hard truths at work and at home, from why and just to sorry and calm down, drawing on Crucial Conversations and NVC."
 date: 2020-12-31
 topic: "communication"
 medium_url: https://medium.com/@rozmadder/may-i-have-a-few-words-with-you-2e52874a0a44

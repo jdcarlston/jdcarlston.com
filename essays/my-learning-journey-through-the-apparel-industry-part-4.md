@@ -1,6 +1,7 @@
 ---
 title: "My Learning Journey Through the Apparel Industry — Part 4"
 subtitle: "Entrepreneurial Insights Before Building"
+description: "Notes from the last day of a research trip into the apparel industry: an investor offer sheet, a Wardley map of the industry, and architecture before AI agents."
 date: 2026-05-15
 topic: "apparel"
 series: apparel

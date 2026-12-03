@@ -1,6 +1,7 @@
 ---
 title: "Trust is a Jenky State Machine"
 subtitle: "Let’s Have a Conversation About It"
+description: "Trust equals consistency over time. How we build and break trust with ourselves, our teams and our institutions, and why trust behaves like a state machine."
 date: 2021-02-08
 topic: "trust"
 medium_url: https://medium.com/@rozmadder/trust-is-a-jenky-state-machine-95e4663588fd

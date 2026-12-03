@@ -1,5 +1,6 @@
 ---
 title: "Becoming Resilient in the Age of A.I."
+description: "How engineers can keep learning as AI changes the work: the DIKW pyramid, evolutionary learning, a personal tech radar, concept maps and Wardley maps."
 date: 2024-01-24
 topic: "ai"
 medium_url: https://medium.com/@rozmadder/a-bunch-of-things-that-can-help-you-code-the-future-ef934bc97411

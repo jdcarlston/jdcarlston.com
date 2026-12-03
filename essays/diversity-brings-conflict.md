@@ -1,6 +1,7 @@
 ---
 title: "Diversity Brings Conflict"
 subtitle: "And What to do About It…"
+description: "Diversity brings conflict, and that isn't a bad thing. On identity, bias, privilege, and how meeting people unlike us redraws the maps we live by."
 date: 2026-06-17
 topic: "teams"
 medium_url: https://medium.com/@rozmadder/diversity-brings-conflict-a0e6021cc06d

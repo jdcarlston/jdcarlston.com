@@ -1,5 +1,6 @@
 ---
 title: "Leaning Tower Mistakes Cost Companies Billions"
+description: "Businesses topple when their foundations aren't conceptually sound. On leadership errors, dispersion and turbulence in complex systems, and how to keep them standing."
 date: 2024-02-13
 topic: "leadership"
 medium_url: https://medium.com/@rozmadder/leaning-tower-mistakes-cost-companies-billions-5e729afc07ec

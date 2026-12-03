@@ -1,6 +1,7 @@
 ---
 title: "When Quality is Important"
 subtitle: "Quality Attribute Scenario Canvas"
+description: "How Quality Attribute Scenarios from Carnegie Mellon's Software Engineering Institute help a team plan chaos engineering and fitness functions, with a canvas."
 date: 2021-01-05
 topic: "architecture"
 medium_url: https://medium.com/@rozmadder/when-quality-is-important-6cda3e3099e

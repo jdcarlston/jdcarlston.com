@@ -1,6 +1,7 @@
 ---
 title: "What in the World Is World-Class Engineering? — Part 2"
 subtitle: "A Complexity of Human Needs to Be Met"
+description: "Part 2 of a series on world-class engineering: getting from definitions to measurable value, and why humanocracies ask better questions than bureaucracies."
 date: 2021-03-02
 topic: "engineering"
 series: world-class
